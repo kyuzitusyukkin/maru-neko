@@ -831,12 +831,12 @@ class Component extends DCLogic {
     c.save(); c.translate(360, 290); c.scale(3.2, 3.2); info.draw(c); c.restore();
     c.fillStyle = '#6E6684'; c.font = '700 28px sans-serif'; c.fillText(info.sub, 360, 470);
     c.fillStyle = '#2B2640'; c.font = '700 96px sans-serif'; c.fillText(Number(info.score).toLocaleString(), 360, 575);
-    c.fillStyle = '#9D98A6'; c.font = '700 24px sans-serif'; c.fillText('#ねこアプリ', 360, 638);
+    c.fillStyle = '#9D98A6'; c.font = '700 24px sans-serif'; c.fillText('#ぷにぷにきゃっとドロップ', 360, 638);
     return cv;
   }
   shareRes(where) {
     const info = this.cardInfo();
-    const text = `${info.title}で ${Number(info.score).toLocaleString()} 点！ #ねこアプリ`;
+    const text = `${info.title}で ${Number(info.score).toLocaleString()} 点！ #ぷにぷにきゃっとドロップ`;
     let cv; try { cv = this.resultCard(); } catch (e) { return; }
     if (where === 'dl') {
       const a = document.createElement('a'); a.href = cv.toDataURL('image/png'); a.download = info.file; document.body.appendChild(a); a.click(); a.remove();
