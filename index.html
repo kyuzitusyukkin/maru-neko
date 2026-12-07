@@ -420,7 +420,7 @@ const getAdPlays = (g) => { try { return Number(window.localStorage.getItem(`adp
 const addAdPlay = (g) => { try { window.localStorage.setItem(`adplays:${g}:${dayKey()}`, String(getAdPlays(g) + 1)); } catch (e) {} };
 const isSub = () => { try { return window.localStorage.getItem('premium') === '1'; } catch (e) { return false; } };
 const GID = 'catdrop';
-// BGM：BGMer（https://bgmer.net）の曲（6_BPM80_LONG）。ユーザーからもらった mp3 を AAC 128kbps の mp4 にして置いてある（約3.9MB・3分58秒・ループ）
+// BGM：BGMer（https://bgmer.net）の「Drunk」Lunar Eclipse（ぷにぷにきゃっとソートと同じ曲）。128kbps の mp3・ループ
 const BGM_URL = 'bgm.mp3';
 // ---- 音のエンジン ----
 // 楽器の作り方と、盛り上がりに合わせて音を重ねていくしくみは dopa-drill（https://github.com/grmchn/dopa-drill）を参考に、
